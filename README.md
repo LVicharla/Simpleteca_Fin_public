@@ -45,6 +45,8 @@ Además, una lista de incidencias para localizarlas.
 ### Informe financiero
 Informe en PDF con gráficos, semáforos, explicaciones redactadas a partir de los datos, puntos de atención y glosario.
 
+📄 [Ver un informe de ejemplo (PDF, 5 páginas)](Reports/Informe_financiero_ejecutivo.pdf): empresa ficticia, enero – octubre de 2026.
+
 ### Privacidad
 - Sin conexión bancaria.
 - Cada usuario solo accede a sus propios datos.
