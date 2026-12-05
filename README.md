@@ -1,3 +1,5 @@
+
+
 # Simpleteca Fin
 
 **Finanzas que se explican.** Aplicación web de análisis financiero para empresas, centrada en la cuenta de resultados (P&L) y en la contabilidad de gestión.
@@ -7,7 +9,7 @@
 
 ## Vídeo de la aplicación
 
-Cómo es Simpleteca Fin por dentro: **[ENLACE AL VÍDEO PENDIENTE]**
+[▶ Ver el vídeo de la aplicación](https://github.com/user-attachments/assets/00251168-0d7e-4106-9375-a1a7119c9b76)  
 
 ## El problema
 
